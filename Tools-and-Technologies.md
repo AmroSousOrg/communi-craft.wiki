@@ -10,6 +10,7 @@ This section outlines the tools and packages utilized in the development of the 
 
 ## Documentation
 
+- **Apidog**: A tool for generating interactive and user-friendly API documentation. It provides a convenient way to document endpoints, parameters, and responses, making it easier for developers to understand and interact with the API.
 - **jsdoc**: A documentation generator for JavaScript code, used to generate API documentation for methods in project.
 
 ## Validation
